@@ -1,0 +1,11 @@
+calculate_sum_tuple = (5, 10, 15, 20)
+
+def calculate_sum(*numbers):
+  print(sum(numbers))
+
+calculate_sum(*calculate_sum_tuple)
+
+
+
+
+
